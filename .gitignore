@@ -1,0 +1,14 @@
+# Maven
+target/
+
+# Java
+*.class
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+
+# Logs
+*.log
